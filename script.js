@@ -112,6 +112,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // 6. Back to Top Button
+  const backToTop = document.getElementById('backToTop');
+
+  if (backToTop) {
+    const toggleBackToTop = () => {
+      backToTop.classList.toggle('visible', window.pageYOffset > 400);
+    };
+
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
   // Recalculate open FAQ heights on window resize to ensure no text clipping
   window.addEventListener('resize', () => {
     const activeItem = document.querySelector('.faq-item.active');
