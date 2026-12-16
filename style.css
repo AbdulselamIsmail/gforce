@@ -1405,6 +1405,11 @@ ul {
   color: var(--primary-deep);
 }
 
+.badge-panel {
+  background: var(--primary-deep);
+  color: var(--bg-main);
+}
+
 .badge-mola {
   background: var(--bg-tinted);
   color: var(--text-muted);
